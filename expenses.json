@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1774548893125-0",
+    "date": "01/03/2026",
+    "description": "Stipendio",
+    "amount": 1500,
+    "category": "Entrate"
+  },
+  {
+    "id": "1774548893125-1",
+    "date": "05/03/2026",
+    "description": "Supermercato",
+    "amount": 80,
+    "category": "Alimentari"
+  },
+  {
+    "id": "1774548893125-2",
+    "date": "08/01/2026",
+    "description": "gamestop",
+    "amount": 90,
+    "category": "Intrattenimento"
+  },
+  {
+    "id": "1774548893125-3",
+    "date": "02/02/2026",
+    "description": "Palestra",
+    "amount": 40,
+    "category": "Salute e Benessere"
+  },
+  {
+    "id": "1774548893125-4",
+    "date": "01/02/2026",
+    "description": "Abbonamento pullman",
+    "amount": 30,
+    "category": "Trasporti"
+  }
+]
